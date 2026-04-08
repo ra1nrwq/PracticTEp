@@ -1,0 +1,3 @@
+Установка pip install fastapi uvicorn pydantic g4f
+Открытие файлаcd /d
+Запуск сервера uvicorn main:app --reload
